@@ -7,6 +7,8 @@
 
 Implementación del juego clásico Snake construida con React y Vite
 
+<img width="800" height="449" alt="running" src="https://github.com/user-attachments/assets/0968719f-86e3-488e-9e2d-2d0b5a49ec86" />
+
 ## Ejecución 
 
 ```bash
