@@ -65,3 +65,10 @@ src/
 └── index.css
 globales, reset, tipografía
 ```
+
+## Cómo jugar
+
+- Usa las flechas del teclado o las teclas W/A/S/D para mover la serpiente.
+- Come la comida que aparece en el tablero para aumentar tu puntuación y hacerla más larga.
+- Evita chocar contra los bordes del tablero y contra tu propia cola; si ocurre, el juego termina.
+- Pausa, reinicia o vuelve a la pantalla de inicio desde los controles del juego.
