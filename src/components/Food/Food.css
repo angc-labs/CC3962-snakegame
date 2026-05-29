@@ -1,0 +1,29 @@
+.food {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: food-pulse 0.8s ease-in-out infinite alternate;
+}
+
+.food-inner {
+  width: 60%;
+  height: 60%;
+  background: var(--food);
+  border-radius: 50%;
+  box-shadow:
+    0 0 8px var(--food),
+    0 0 20px var(--food-glow),
+    inset 0 0 6px rgba(255,255,255,0.3);
+}
+
+@keyframes food-pulse {
+  from {
+    transform: scale(0.85);
+    filter: brightness(0.8);
+  }
+  to {
+    transform: scale(1.1);
+    filter: brightness(1.2);
+  }
+}

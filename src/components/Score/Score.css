@@ -1,0 +1,41 @@
+.score-panel {
+  display: flex;
+  gap: 32px;
+  justify-content: center;
+  padding: 12px 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  margin-bottom: 12px;
+}
+
+.score-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.score-label {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 7px;
+  color: var(--text-dim);
+  letter-spacing: 1px;
+}
+
+.score-value {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 14px;
+  color: var(--text);
+  letter-spacing: 2px;
+}
+
+.score-value.accent {
+  color: var(--accent);
+  text-shadow: 0 0 10px var(--accent);
+}
+
+.score-value.gold {
+  color: var(--gold);
+  text-shadow: 0 0 10px var(--gold);
+}

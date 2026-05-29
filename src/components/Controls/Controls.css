@@ -1,0 +1,37 @@
+.controls {
+  display: grid;
+  grid-template-areas:
+    ". up ."
+    "left . right"
+    ". down .";
+  gap: 6px;
+  margin-top: 16px;
+}
+
+.ctrl-btn {
+  width: 44px;
+  height: 44px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--accent);
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: all 0.1s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ctrl-btn:hover   { background: var(--accent-dim); border-color: var(--accent); }
+.ctrl-btn:active  { transform: scale(0.9); background: var(--accent-dim); }
+
+.ctrl-up    { grid-area: up; }
+.ctrl-left  { grid-area: left; }
+.ctrl-right { grid-area: right; }
+.ctrl-down  { grid-area: down; }
+
+.controls--disabled .ctrl-btn {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
